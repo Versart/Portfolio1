@@ -1,0 +1,6 @@
+# Currículo em PDF mantido apenas localmente até ser hospedado
+assets/docs/*.pdf
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
